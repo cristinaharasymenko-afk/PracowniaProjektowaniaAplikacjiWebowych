@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoApp</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="ToDoApp.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="lista">
+            <h2>Moje plany</h2>
+
+            <div id="TasksListView"></div>
+        </div>
+
+        <div class="formularz">
+
+            <h2>Wpisz plany:</h2>
+
+            <input
+                type="text"
+                id="TitleTextBox"
+            >
+
+            <h2>Termin:</h2>
+
+            <input
+                type="date"
+                id="DueDateDatePicker"
+            >
+
+            <button id="DostosujButton">
+                Dostosuj
+            </button>
+
+            <p id="komunikat"></p>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

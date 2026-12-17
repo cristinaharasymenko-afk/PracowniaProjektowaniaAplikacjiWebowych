@@ -1,0 +1,107 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    width: 725px;
+    height: 484px;
+    box-sizing: border-box;
+    padding: 16px;
+    margin: 20px auto;
+    background-color: white;
+}
+
+.lista {
+    width: 315px;
+    flex-shrink: 0;
+    overflow-y: auto;
+}
+
+.lista h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.formularz {
+    width: 250px;
+    margin-left: auto;
+    margin-right: 28px;
+    margin-top: 10px;
+}
+
+.formularz h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin: 0 0 8px 0;
+}
+
+input {
+    width: 250px;
+    height: 40px;
+    box-sizing: border-box;
+    font-size: 16px;
+    padding: 5px;
+    margin-bottom: 24px;
+}
+
+button {
+    width: 140px;
+    height: 40px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #eeeeee;
+    border: 1px solid #aaaaaa;
+    border-radius: 2px;
+}
+
+button:hover {
+    background-color: #39b2e2;
+}
+
+.plan {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    align-items: center;
+}
+
+.plan strong {
+    font-weight: 600;
+}
+
+#komunikat {
+    color: red;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+@media (max-width: 750px) {
+    .container {
+        width: 100%;
+        height: auto;
+        min-height: 484px;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .lista {
+        width: 100%;
+    }
+
+    .formularz {
+        margin: 0;
+        width: 100%;
+    }
+
+    input {
+        max-width: 100%;
+    }
+}
