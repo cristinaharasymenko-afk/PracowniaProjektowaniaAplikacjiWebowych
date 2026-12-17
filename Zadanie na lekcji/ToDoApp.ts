@@ -28,7 +28,7 @@ function wyswietlPlany(): void {
         nazwa.textContent = plan.Title;
 
         const data = document.createElement("span");
-        data.textContent = " -> " + plan.DueDate.split("-").reverse().join(".");
+        data.textContent = " Zaplanowana data " + plan.DueDate.split("-").reverse().join(".");
 
         element.appendChild(nazwa);
         element.appendChild(data);
